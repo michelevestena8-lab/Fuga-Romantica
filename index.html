@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La nostra fuga romantica ❤️</title>
+<style>
+:root{--wine:#7b263b;--cream:#fff8ef;--gold:#c8a66a;--ink:#382b2b}
+*{box-sizing:border-box} body{margin:0;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:linear-gradient(160deg,#f9eee5,#fffaf4 55%,#f2e3d6);min-height:100vh}
+.hero{min-height:92vh;display:flex;align-items:center;justify-content:center;padding:28px 16px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 15%,#ffffffb8,transparent 58%)}
+.card{position:relative;max-width:760px;width:100%;text-align:center;background:#fffaf2e8;border:1px solid #d9c39d;border-radius:26px;padding:clamp(24px,6vw,58px);box-shadow:0 20px 55px #6b3b2418}
+.kicker{letter-spacing:.22em;text-transform:uppercase;font:12px Arial,sans-serif;color:var(--wine)}
+h1{font-size:clamp(34px,7vw,62px);font-weight:normal;color:var(--wine);line-height:1.08;margin:18px 0}
+.lead{font-size:clamp(17px,3vw,21px);line-height:1.7;max-width:590px;margin:0 auto}
+.heart{font-size:30px;color:var(--wine);margin:18px}
+.divider{width:85px;height:1px;background:var(--gold);margin:26px auto}
+.btn{display:inline-block;border:1px solid var(--wine);background:var(--wine);color:white;padding:13px 22px;border-radius:999px;font:14px Arial,sans-serif;cursor:pointer;margin:8px}
+.btn.secondary{background:transparent;color:var(--wine)}
+.reveal{display:none;margin:24px auto 0;max-width:580px;padding:22px;border-radius:18px;background:#f6e9dc;border:1px solid #e2cba8;line-height:1.7;font-size:18px}
+.reveal.show{display:block;animation:fade .7s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+footer{font:12px Arial,sans-serif;letter-spacing:.08em;color:#8b7169;margin-top:30px}
+</style>
+</head>
+<body>
+<main class="hero"><section class="card">
+<div class="kicker">Un regalo di Natale · per noi due</div>
+<h1>La nostra<br>fuga romantica</h1>
+<div class="heart">♡</div>
+<p class="lead">Amore, quest’anno volevo regalarti qualcosa da vivere insieme.<br>
+Un piccolo viaggio per staccare dalla routine, rilassarci e creare un ricordo tutto nostro.</p>
+<div class="divider"></div>
+<p class="lead" style="font-size:16px">Ci sono due piccole sorprese da scoprire…</p>
+<button class="btn" onclick="reveal('spa')">Scopri la prima sorpresa ✨</button>
+<div id="spa" class="reveal">
+<div class="kicker">La destinazione</div>
+<h2 style="font-weight:normal;color:#7b263b">QC Terme Dolomiti</h2>
+<p>Prepara il costume: ci aspetta una giornata tra acqua calda, montagne e relax, alle QC Terme Dolomiti a Pozza di Fassa. E soprattutto, ci saremo noi due. ❤️</p>
+</div>
+<br>
+<button class="btn secondary" onclick="reveal('stay')">E non è finita… ♡</button>
+<div id="stay" class="reveal">
+<div class="kicker">La seconda sorpresa</div>
+<h2 style="font-weight:normal;color:#7b263b">Una notte tutta nostra</h2>
+<p>Ho pensato anche a un posticino accogliente in montagna dove fermarci, goderci la serata e svegliarci senza fretta.</p>
+<p><em>Il B&B e la data li scegliamo insieme, appena sapremo quando sarai libera dagli esami.</em></p>
+<p>Il regalo è questo: tempo insieme. Non vedo l’ora. ❤️</p>
+</div>
+<div class="divider"></div>
+<p style="font-size:20px;color:#7b263b">Buon Natale, amore mio. Ti amo.</p>
+<footer>LA DATA LA SCEGLIAMO INSIEME · IL RICORDO SARÀ NOSTRO</footer>
+</section></main>
+<script>function reveal(id){document.getElementById(id).classList.add('show');}</script>
+</body></html>
